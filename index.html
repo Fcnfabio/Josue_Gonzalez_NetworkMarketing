@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1"/>
+  <title>Josué Gonzalez</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Raleway:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <canvas id="bg"></canvas>
+  <div class="noise"></div>
+  <div class="glow-orb orb1"></div>
+  <div class="glow-orb orb2"></div>
+
+  <!-- Ticker -->
+  <div class="ticker-wrap">
+    <div class="ticker">
+      <span class="t up">CRECIMIENTO <b>EXPONENCIAL</b></span><span class="dot">·</span>
+      <span class="t gold">LIBERTAD FINANCIERA <b>✦</b></span><span class="dot">·</span>
+      <span class="t up">FOREX <b>+ACTIVO</b></span><span class="dot">·</span>
+      <span class="t gold">RED DE ÉXITO <b>GLOBAL</b></span><span class="dot">·</span>
+      <span class="t up">XAU <b>+0.91%</b></span><span class="dot">·</span>
+      <span class="t gold">MENTALIDAD <b>GANADORA</b></span><span class="dot">·</span>
+      <span class="t up">CRECIMIENTO <b>EXPONENCIAL</b></span><span class="dot">·</span>
+      <span class="t gold">LIBERTAD FINANCIERA <b>✦</b></span><span class="dot">·</span>
+      <span class="t up">FOREX <b>+ACTIVO</b></span><span class="dot">·</span>
+      <span class="t gold">RED DE ÉXITO <b>GLOBAL</b></span>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- Avatar -->
+    <div class="av-wrap">
+      <div class="av-ring"></div>
+      <div class="av-ring r2"></div>
+      <div class="av-frame">
+        <img src="photo.jpg" alt="Josué Gonzalez" class="av-img"
+          onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+        <div class="av-fb">JG</div>
+      </div>
+      <span class="av-live"><span class="live-dot"></span>ACTIVO</span>
+    </div>
+
+    <!-- Nombre -->
+    <div class="name-wrap">
+      <p class="name-loc">BUCARAMANGA · CO</p>
+      <h1 class="name">
+        JOSUÉ<br/>
+        <span class="name-hl">GONZALEZ</span>
+      </h1>
+      <div class="role-row">
+        <span class="role-arrow">◆</span>
+        <span id="typed"></span><span class="caret">|</span>
+      </div>
+    </div>
+
+    <!-- Quote -->
+    <blockquote class="quote">
+      <div class="quote-bar"></div>
+      <p>"El éxito no es un destino, es un camino que se construye<br/>
+      <span class="q-em">con visión, acción y la red correcta a tu lado."</span></p>
+    </blockquote>
+
+    <!-- Links -->
+    <nav class="links">
+
+      <!-- 1. Weltrade -->
+      <a class="lk lk-wt" href="https://track.gowt.me/visit/?bta=63741&brand=weltrade" target="_blank" rel="noopener">
+        <div class="lk-icon lk-icon-img">
+          <img src="Weltrade.png" alt="Weltrade" onerror="this.style.display='none'"/>
+        </div>
+        <div class="lk-body">
+          <span class="lk-cta">BROKER RECOMENDADO</span>
+          <span class="lk-name">Weltrade <span class="chip">BROKER</span></span>
+        </div>
+        <span class="lk-arr">↗</span>
+        <div class="lk-pulse"></div>
+      </a>
+
+      <!-- 2. VT Markets -->
+      <a class="lk lk-vt" href="https://vtm.pro/Nfmyme" target="_blank" rel="noopener">
+        <div class="lk-icon lk-icon-img">
+          <img src="VTMarkets.png" alt="VT Markets" onerror="this.style.display='none'"/>
+        </div>
+        <div class="lk-body">
+          <span class="lk-cta">OPERA FOREX Y MERCADOS</span>
+          <span class="lk-name">VT Markets <span class="chip">BROKER</span></span>
+        </div>
+        <span class="lk-arr">↗</span>
+        <div class="lk-pulse lk-pulse-vt"></div>
+      </a>
+
+      <!-- 3. Vantage -->
+      <a class="lk lk-vg" href="https://vigco.co/la-com-inv/DP9Py2kb" target="_blank" rel="noopener">
+        <div class="lk-icon lk-icon-img lk-icon-vg">
+          <img src="Vantage.png" alt="Vantage" onerror="this.style.display='none'"/>
+        </div>
+        <div class="lk-body">
+          <span class="lk-cta">OPERA CON SEÑALES</span>
+          <span class="lk-name">Vantage <span class="chip chip-vg">SEÑALES</span></span>
+        </div>
+        <span class="lk-arr">↗</span>
+        <div class="lk-pulse lk-pulse-vg"></div>
+      </a>
+
+      <!-- 4. Instagram -->
+      <a class="lk lk-ig" href="https://www.instagram.com/josue_gonzalez_mkd?igsh=OHUzdDFuMWF4Znky&utm_source=qr" target="_blank" rel="noopener">
+        <div class="lk-icon">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+          </svg>
+        </div>
+        <div class="lk-body">
+          <span class="lk-cta">SÍGUEME</span>
+          <span class="lk-name">Instagram</span>
+        </div>
+        <span class="lk-arr">↗</span>
+      </a>
+
+      <!-- 5. TikTok -->
+      <a class="lk lk-tt" href="https://www.tiktok.com/@josuejosegonzalez?_r=1&_t=ZS-95mzaUQTJ9M" target="_blank" rel="noopener">
+        <div class="lk-icon">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.18 8.18 0 004.78 1.52V6.76a4.85 4.85 0 01-1.01-.07z"/>
+          </svg>
+        </div>
+        <div class="lk-body">
+          <span class="lk-cta">MI CONTENIDO</span>
+          <span class="lk-name">TikTok</span>
+        </div>
+        <span class="lk-arr">↗</span>
+      </a>
+
+    </nav>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p class="ft-copy">© 2026 Josué Gonzalez</p>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
